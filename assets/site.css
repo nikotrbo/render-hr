@@ -490,3 +490,47 @@ html[data-lang="en"] .lang [data-set-lang="en"], html[data-lang="hr"] .lang [dat
 .course-title .probai { font-size: clamp(48px, 6.4vw, 92px); }
 .h-hero { font-size: clamp(44px, 7.4vw, 108px); max-width: none; }
 @media (min-width: 1101px) { .hero-mark { width: min(21vw, 300px); } }
+
+/* =========================================================
+   v6 — wow
+   ========================================================= */
+/* Intro curtain (first visit per session) */
+.intro { display: none; }
+.has-intro .intro {
+  display: grid; place-items: center; position: fixed; inset: 0; z-index: 200; background: #000;
+  clip-path: inset(0 0 0 0); animation: curtain 1s cubic-bezier(.76,0,.24,1) 1.25s forwards;
+}
+.intro svg { width: clamp(56px, 7vw, 84px); fill: none; stroke: #fff; stroke-width: 28; stroke-linecap: round; overflow: visible; animation: introScale 1.2s cubic-bezier(.76,0,.24,1) 1.05s forwards; }
+.intro circle { stroke-dasharray: 315; stroke-dashoffset: 315; animation: draw .85s var(--ease) .1s forwards; }
+.intro path { stroke-dasharray: 125; stroke-dashoffset: 125; animation: draw .55s var(--ease) .6s forwards; }
+@keyframes curtain { to { clip-path: inset(0 0 100% 0); visibility: hidden; } }
+@keyframes introScale { to { transform: scale(.6) translateY(-30px); opacity: 0; } }
+.has-intro h1 .line > span { animation-delay: 1.5s; }
+.has-intro h1 .line:nth-child(2) > span { animation-delay: 1.62s; }
+.has-intro .hero-mark .r1 { animation-delay: 1.7s; }
+.has-intro .hero-mark .r2 { animation-delay: 1.9s; }
+.has-intro .hero-mark .stem { animation-delay: 2.1s; }
+
+/* Coming soon */
+.soon {
+  display: inline-flex; align-items: center; gap: 7px; vertical-align: middle;
+  font-family: 'Geist Mono', monospace; font-size: 10.5px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; line-height: 1;
+  padding: 5px 10px 5px 9px; border-radius: 999px; box-shadow: inset 0 0 0 1px currentColor; white-space: nowrap;
+}
+.soon::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; animation: pulse 1.6s infinite; }
+.srows h3 .soon { margin-left: 10px; position: relative; top: -3px; }
+.ticks .soon { margin-left: 8px; font-size: 9.5px; padding: 4px 8px; }
+.is-soon h3 > span:first-child, .is-soon p > span:first-child { opacity: .62; transition: opacity .45s; }
+.srows > li.is-soon:hover h3 > span:first-child, .srows > li.is-soon:hover p > span:first-child { opacity: 1; }
+.notify { display: inline-flex; gap: 6px; margin-top: 10px; color: var(--ink); font-weight: 500; border-bottom: 1px solid currentColor; padding-bottom: 1px; }
+.srows > li:hover .notify { color: #fff; }
+.notify:hover .arrow { transform: translate(2px, -2px); }
+
+/* Full-bleed work frame that opens up on scroll */
+.bleed { width: 100vw; margin-left: calc(50% - 50vw); }
+.bleed .big-frame { border-radius: var(--rad, 28px); transform: scale(var(--s, .84)); transform-origin: 50% 0; will-change: transform; transition: none; aspect-ratio: 21 / 9; }
+.bleed .big-frame .meta { padding-inline: max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad))); }
+@media (max-width: 720px) { .bleed .big-frame { aspect-ratio: 4 / 5; } }
+
+/* Magnetic */
+.mag { transition: transform .5s var(--ease); }

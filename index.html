@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-hr="arhik — Gradimo budućnost s AI-jem">arhik — Building the future with AI</title>
-<meta name="description" content="arhik builds the future with AI: AI projects, private local AI and full video production. Plus probAI, where anyone learns the basics." data-hr="arhik gradi budućnost s AI-jem: AI projekti, privatni lokalni AI i kompletna video produkcija. Uz to probAI, gdje svatko nauči osnove.">
+<meta name="description" content="arhik builds the future with AI: AI projects and full video production, with private local AI coming soon. Plus probAI, where anyone learns the basics." data-hr="arhik gradi budućnost s AI-jem: AI projekti i kompletna video produkcija, a privatni lokalni AI stiže uskoro. Uz to probAI, gdje svatko nauči osnove.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="arhik — Building the future with AI">
-<meta property="og:description" content="AI projects, private local AI and full video production. From the first idea to the final cut.">
+<meta property="og:description" content="AI projects and full video production, from the first idea to the final cut.">
 <meta property="og:image" content="assets/brand/og.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -17,10 +17,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Unbounded:wght@800&display=swap" rel="stylesheet">
+<script>try{if(!sessionStorage.getItem("arhik-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("has-intro");sessionStorage.setItem("arhik-intro","1")}}catch(e){}</script>
 <script src="assets/lang.js"></script>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<div class="intro" aria-hidden="true"><svg viewBox="22 36 142 152"><circle cx="86" cy="112" r="50"/><path d="M150,50 V174"/></svg></div>
 <div class="cursor" aria-hidden="true"></div>
 
 <header class="nav" id="nav">
@@ -58,7 +60,7 @@
         <span class="line"><span class="soft" data-hr="S AI-jem.">With AI.</span></span>
       </h1>
       <div class="hero-foot reveal">
-        <p data-hr="arhik gradi AI projekte, privatni lokalni AI i kompletne video produkcije, od prve ideje do finalnog reza. A uz probAI svakoga naučimo osnove.">arhik builds AI projects, private local AI and full video productions, from the first idea to the final cut. And with probAI, we teach anyone the basics.</p>
+        <p data-hr="arhik gradi AI projekte i kompletne video produkcije, od prve ideje do finalnog reza. Privatni lokalni AI stiže uskoro. A uz probAI svakoga naučimo osnove.">arhik builds AI projects and full video productions, from the first idea to the final cut. Private local AI is coming soon. And with probAI, we teach anyone the basics.</p>
         <div class="cta">
           <a class="btn big" href="mailto:rndr.contact@gmail.com?subject=New%20project%20for%20arhik"><span data-hr="Pokreni projekt">Start a project</span> <span class="arrow">↗</span></a>
           <a class="btn-probai" href="https://claude.ai/artifact/JEE5M4aGViHthUP4D3KjKq" target="_blank" rel="noopener"><span class="probai">prob<i>AI</i></span><span class="arrow">↗</span></a>
@@ -69,7 +71,7 @@
         <div class="path-track"><i class="path-fill"></i></div>
         <ol class="path-stops">
           <li><span class="node"></span><span class="mono">01</span><b data-hr="Osnove">The basics</b><span class="muted" data-hr="Kako AI radi i kako ga koristiti">How AI works and how to use it</span></li>
-          <li><span class="node"></span><span class="mono">02</span><b data-hr="Pravi projekti">Real projects</b><span class="muted" data-hr="Web, alati, automatizacije, lokalni AI">Sites, tools, automations, local AI</span></li>
+          <li><span class="node"></span><span class="mono">02</span><b data-hr="Pravi projekti">Real projects</b><span class="muted" data-hr="Web, alati i automatizacije">Sites, tools and automations</span></li>
           <li><span class="node"></span><span class="mono">03</span><b data-hr="Puna produkcija">Full production</b><span class="muted" data-hr="Filmovi, reklame i promo videi">Films, ads and launch videos</span></li>
         </ol>
         <div class="path-who">
@@ -97,7 +99,7 @@
         <p data-hr="Tvoju ideju vodimo do kraja, od prve verzije do finalnog reza. Brzo, precizno i bez kompromisa u izgledu.">We take your idea all the way, from the first build to the final cut. Fast, precise, and with no compromise on how it looks.</p>
         <ul class="ticks">
           <li data-hr="Web stranice, alati i automatizacije">Websites, tools and automations</li>
-          <li data-hr="Lokalni AI na tvom računalu ili serveru">Local AI on your own machine or server</li>
+          <li data-hr="Lokalni AI na tvom računalu <span class=&quot;soon&quot;>Uskoro</span>">Local AI on your own machine <span class="soon">Coming soon</span></li>
           <li data-hr="Kompletna AI video produkcija">Full AI video production</li>
         </ul>
         <span class="door-cta"><span data-hr="Pogledaj što radimo">See what we build</span> <span class="arrow">↗</span></span>
@@ -136,10 +138,10 @@
           <p data-hr="AI pomoćnici koji rade dosadne poslove i povezuju aplikacije koje već koristiš.">AI helpers that do the repeat work and connect the apps you already use.</p>
           <ul><li data-hr="Agenti">Agents</li><li data-hr="Tokovi rada">Workflows</li><li data-hr="Chatbotovi">Chatbots</li></ul>
         </li>
-        <li>
+        <li class="is-soon">
           <span class="mono">C</span>
-          <h3 data-hr="Lokalni AI i hosting">Local AI setup &amp; hosting</h3>
-          <p data-hr="Privatni AI koji radi na tvom računalu ili serveru. Postavimo ga, hostamo i održavamo. Tvoji podaci ne izlaze iz kuće.">Private AI that runs on your own machine or server. We set it up, host it and keep it running. Your data never leaves the building.</p>
+          <h3><span data-hr="Lokalni AI i hosting">Local AI setup &amp; hosting</span> <span class="soon" data-hr="Uskoro">Coming soon</span></h3>
+          <p><span data-hr="Privatni AI koji će raditi na tvom računalu ili serveru. Postavit ćemo ga, hostati i održavati, a tvoji podaci neće izlaziti iz kuće.">Private AI that will run on your own machine or server. We'll set it up, host it and keep it running, and your data never leaves the building.</span> <a class="notify" href="mailto:rndr.contact@gmail.com?subject=Local%20AI%20waitlist"><span data-hr="Javi mi kad krene">Tell me when it's live</span> <span class="arrow">↗</span></a></p>
           <ul><li data-hr="Lokalni modeli">Local models</li><li data-hr="Privatni hosting">Private hosting</li><li data-hr="Podrška">Support</li></ul>
         </li>
         <li>
@@ -171,14 +173,14 @@
         <span class="mono" data-hr="02 — Radovi">02 — Selected work</span>
         <h2 data-hr="Napravio arhik.">Built by arhik.</h2>
       </div>
-      <a class="frame big-frame reveal" href="work/minex-seedplex.html" aria-label="MineX × Seedplex">
+      <div class="bleed"><a class="frame big-frame" href="work/minex-seedplex.html" aria-label="MineX × Seedplex">
         <video src="assets/work/minex-seedplex/loop.mp4" poster="assets/work/minex-seedplex/poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
         <div class="scrim"></div>
         <div class="meta">
           <div><span class="mono" style="opacity:.7">Launch film · 16:9 · 22 s</span><b>MineX × Seedplex</b></div>
           <span class="play"><i></i><span class="lbl" data-hr="Pogledaj film">Watch the film</span></span>
         </div>
-      </a>
+      </a></div>
       <div class="work-row reveal">
         <a href="work/minex-seedplex.html" class="work-link"><span data-hr="Pročitaj kako je nastao">Read how it was made</span><span class="arrow">↗</span></a>
         <span class="muted mono" data-hr="Uskoro još radova">More work coming soon</span>
