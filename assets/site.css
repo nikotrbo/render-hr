@@ -453,3 +453,30 @@ html[data-lang="en"] .lang [data-set-lang="en"], html[data-lang="hr"] .lang [dat
 .path.in li:nth-child(1) .node { background: var(--pop); box-shadow: inset 0 0 0 1.5px var(--pop); }
 .marquee span.p { color: var(--pop); }
 .hero .dot { background: var(--pop); }
+
+/* probAI button */
+.btn-probai {
+  position: relative; overflow: hidden; isolation: isolate;
+  display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 20px 0 22px; border-radius: 999px;
+  background: var(--pop); color: #fff; font-size: 15px; font-weight: 500;
+  box-shadow: 0 10px 30px -12px var(--pop);
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease);
+}
+.btn-probai .probai { color: #fff; font-size: 19px; letter-spacing: -0.02em; }
+.btn-probai .sub { font-size: 11px; opacity: .75; padding: 3px 8px; border-radius: 999px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.35); }
+.btn-probai .lbl { opacity: .85; }
+.btn-probai::after {
+  content: ''; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.28) 50%, transparent 70%);
+  transform: translateX(-120%); animation: shine 4.5s var(--ease) 1.5s infinite;
+}
+@keyframes shine { 0% { transform: translateX(-120%); } 35%, 100% { transform: translateX(120%); } }
+.btn-probai:hover { transform: translateY(-2px); box-shadow: 0 16px 40px -12px var(--pop); }
+.btn-probai:hover .arrow { transform: translate(2px, -2px); }
+.btn-probai.sm { height: 38px; padding: 0 14px 0 16px; gap: 8px; margin-left: 6px; }
+.btn-probai.sm .probai { font-size: 15px; }
+.nav-links .btn-probai.sm:hover { background: var(--pop); }
+.on-dark .btn-probai { box-shadow: 0 10px 40px -10px var(--pop); }
+@media (max-width: 720px) { .btn-probai.sm { margin-left: 2px; } }
+@media (prefers-reduced-motion: reduce) { .btn-probai::after { display: none; } }
+@media (max-width: 720px) { .nav-links a.btn-probai { display: inline-flex; } .nav-links { gap: 4px; } }
