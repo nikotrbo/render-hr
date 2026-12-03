@@ -534,3 +534,4 @@ html[data-lang="en"] .lang [data-set-lang="en"], html[data-lang="hr"] .lang [dat
 
 /* Magnetic */
 .mag { transition: transform .5s var(--ease); }
+.player.wide { aspect-ratio: 21 / 9; }
