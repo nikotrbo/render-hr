@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>arhik — AI film studio</title>
-<meta name="description" content="arhik is a studio for AI film, motion and brand visuals. We write, direct and finish every frame.">
+<title data-hr="arhik — Gradimo budućnost s AI-jem">arhik — Building the future with AI</title>
+<meta name="description" content="arhik teaches the basics of AI in one clear course, and builds the rest for you: from real projects and local AI to full video production." data-hr="arhik te uči osnove AI-ja kroz jedan jasan tečaj, a ostalo radimo mi: od pravih projekata i lokalnog AI-ja do kompletne video produkcije.">
 <meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="arhik — AI film studio">
-<meta property="og:description" content="Films made with AI. Directed by people.">
+<meta property="og:title" content="arhik — Building the future with AI">
+<meta property="og:description" content="Learn the basics of AI with our course. Or let us do the mastering: from building projects to full video production.">
 <meta property="og:image" content="assets/brand/og.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -16,141 +16,232 @@
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="assets/lang.js"></script>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<div class="cursor" aria-hidden="true"></div>
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a href="#top" class="logo" aria-label="arhik home"><svg viewBox="22 36 537.1 152" role="img" aria-hidden="true"><circle cx="86" cy="112" r="50" fill="none" stroke="currentColor" stroke-width="28"/><path d="M150,50 V174" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round"/><g transform="translate(260.6,56)"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0.00,0)"><circle cx="35.0" cy="65.0" r="30.5"/><path d="M65.5,34.5 V95.5"/></g><g transform="translate(88.00,0)"><path d="M4.5,34.5 V95.5"/><path d="M4.5,61.5 A27,27 0 0 1 31.5,34.5"/></g><g transform="translate(144.00,0)"><path d="M4.5,4.5 V95.5"/><path d="M4.5,59.5 A25,25 0 0 1 54.5,59.5 V95.5"/></g><g transform="translate(221.00,0)"><path d="M4.5,34.5 V95.5"/><circle cx="4.5" cy="14" r="5.175" fill="currentColor" stroke="none"/></g><g transform="translate(248.00,0)"><path d="M4.5,4.5 V95.5"/><path d="M5.5,74 L44,34.5"/><path d="M22,57 L46,95.5"/></g></g></g></svg></a>
+    <a href="#top" class="logo" aria-label="arhik"><svg viewBox="22 36 537.1 152" aria-hidden="true"><circle cx="86" cy="112" r="50" fill="none" stroke="currentColor" stroke-width="28"/><path d="M150,50 V174" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round"/><g transform="translate(260.6,56)"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0.00,0)"><circle cx="35.0" cy="65.0" r="30.5"/><path d="M65.5,34.5 V95.5"/></g><g transform="translate(88.00,0)"><path d="M4.5,34.5 V95.5"/><path d="M4.5,61.5 A27,27 0 0 1 31.5,34.5"/></g><g transform="translate(144.00,0)"><path d="M4.5,4.5 V95.5"/><path d="M4.5,59.5 A25,25 0 0 1 54.5,59.5 V95.5"/></g><g transform="translate(221.00,0)"><path d="M4.5,34.5 V95.5"/><circle cx="4.5" cy="14" r="5.175" fill="currentColor" stroke="none"/></g><g transform="translate(248.00,0)"><path d="M4.5,4.5 V95.5"/><path d="M5.5,74 L44,34.5"/><path d="M22,57 L46,95.5"/></g></g></g></svg></a>
     <nav class="nav-links">
-      <a href="#work">Work</a>
-      <a href="#studio">Studio</a>
-      <a href="#process">Process</a>
-      <a class="btn" href="mailto:rndr.contact@gmail.com?subject=New%20project%20for%20arhik">Start a project</a>
+      <a href="#course" data-hr="Tečaj">Course</a>
+      <a href="#services" data-hr="Usluge">Services</a>
+      <a href="#work" data-hr="Radovi">Work</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en" aria-label="English">EN</button>
+        <button type="button" data-set-lang="hr" aria-label="Hrvatski">HR</button>
+        <i></i>
+      </div>
+      <a class="btn" href="#course" data-hr="Kreni učiti">Start learning</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
+
+  <!-- Hero -->
   <section class="hero">
+    <svg class="hero-mark" viewBox="0 0 400 420" aria-hidden="true">
+      <circle class="ring r1" cx="170" cy="250" r="150"/>
+      <circle class="ring r2" cx="170" cy="250" r="96"/>
+      <rect class="stem" x="324" y="52" width="58" height="350" rx="29"/>
+      <circle class="orbit" cx="170" cy="250" r="123"/>
+      <g class="sat"><circle cx="170" cy="127" r="6"/></g>
+    </svg>
     <div class="wrap">
-      <div class="eyebrow mono"><span class="dot"></span>AI film &amp; visual studio</div>
-      <h1><span class="line"><span>Films made with AI.</span></span><span class="line"><span class="soft">Directed by people.</span></span></h1>
+      <div class="eyebrow mono"><span class="dot"></span><span data-hr="Gradimo budućnost s AI-jem">Building the future with AI</span></div>
+      <h1 class="h-hero">
+        <span class="line"><span data-hr="Nauči AI.">Learn AI.</span></span>
+        <span class="line"><span class="soft" data-hr="Ili ga prepusti">Or let us master it</span></span>
+        <span class="line"><span class="soft" data-hr="nama.">for you.</span></span>
+      </h1>
       <div class="hero-foot reveal">
-        <p>arhik writes, directs and finishes short films, launch videos and brand visuals. The newest models do the heavy lifting. Every frame still passes a human eye.</p>
+        <p data-hr="arhik te uči osnove AI-ja kroz jedan jasan tečaj. Kad ti treba više od osnova, posao radimo sami: od izrade pravih projekata i lokalnog AI-ja do kompletne video produkcije.">arhik teaches the basics of AI in one clear course. When you need more than the basics, we do the work ourselves: from building real projects and local AI to full video production.</p>
         <div class="cta">
-          <a class="btn" href="#work">See the work <span class="arrow">↗</span></a>
-          <a class="btn ghost" href="mailto:rndr.contact@gmail.com?subject=New%20project%20for%20arhik">Start a project</a>
+          <a class="btn" href="#course"><span data-hr="Kreni s tečajem">Start the course</span> <span class="arrow">↗</span></a>
+          <a class="btn ghost" href="#services" data-hr="Prepusti nama">Let us build it</a>
+        </div>
+      </div>
+
+      <div class="path reveal" id="path">
+        <div class="path-track"><i class="path-fill"></i></div>
+        <ol class="path-stops">
+          <li><span class="node"></span><span class="mono">01</span><b data-hr="Osnove">The basics</b><span class="muted" data-hr="Kako AI radi i kako ga koristiti">How AI works and how to use it</span></li>
+          <li><span class="node"></span><span class="mono">02</span><b data-hr="Pravi projekti">Real projects</b><span class="muted" data-hr="Web, alati, automatizacije, lokalni AI">Sites, tools, automations, local AI</span></li>
+          <li><span class="node"></span><span class="mono">03</span><b data-hr="Puna produkcija">Full production</b><span class="muted" data-hr="Filmovi, reklame i promo videi">Films, ads and launch videos</span></li>
+        </ol>
+        <div class="path-who">
+          <span class="who learn mono" data-hr="Ti učiš">You learn it</span>
+          <span class="who build mono" data-hr="Mi gradimo">We build it</span>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="reel">
-    <div class="wrap reveal">
-      <a class="frame" href="work/minex-seedplex.html" aria-label="Watch MineX × Seedplex">
-        <video src="assets/work/minex-seedplex/loop.mp4" poster="assets/work/minex-seedplex/poster.jpg" autoplay muted loop playsinline preload="auto"></video>
-        <div class="scrim"></div>
-        <div class="meta">
-          <div><span class="mono" style="opacity:.7">Latest · 2026</span><b>MineX × Seedplex</b></div>
-          <span class="play"><i></i><span class="lbl">Watch the film</span></span>
-        </div>
+  <!-- Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span data-hr="Nauči">Learn</span><span class="o" data-hr="Izgradi">Build</span><span data-hr="Hostaj">Host</span><span class="o" data-hr="Snimi">Film</span><span data-hr="Isporuči">Ship</span><span class="o">arhik</span>
+      <span data-hr="Nauči">Learn</span><span class="o" data-hr="Izgradi">Build</span><span data-hr="Hostaj">Host</span><span class="o" data-hr="Snimi">Film</span><span data-hr="Isporuči">Ship</span><span class="o">arhik</span>
+    </div>
+  </div>
+
+  <!-- Two doors -->
+  <section class="doors-wrap">
+    <div class="wrap doors">
+      <a class="door reveal" href="#course">
+        <span class="mono muted" data-hr="Tečaj">The course</span>
+        <h2 data-hr="Nauči osnove AI-ja.">Learn the basics of AI.</h2>
+        <p data-hr="Jedan jasan tečaj koji te vodi od nule do sigurnog korištenja AI-ja, složen od onoga što svaki dan koristimo na pravim projektima.">One clear course that takes you from zero to using AI with confidence, built from what we use on real client work every day.</p>
+        <ul class="ticks">
+          <li data-hr="Od prvog prompta">From the very first prompt</li>
+          <li data-hr="Slike, video i izrada s AI-jem">Images, video and building with AI</li>
+          <li data-hr="Na kraju gotov vlastiti projekt">Finish with a project of your own</li>
+        </ul>
+        <span class="door-cta"><span data-hr="Pogledaj što ćeš naučiti">See what you'll learn</span> <span class="arrow">↗</span></span>
+      </a>
+      <a class="door dark reveal" href="#services">
+        <span class="mono muted" data-hr="Radimo za tebe">Done for you</span>
+        <h2 data-hr="Majstorski dio radimo mi.">We do the mastering.</h2>
+        <p data-hr="Nemaš vremena ili želiš da bude napravljeno kako treba? Tvoju ideju vodimo do kraja, od prve verzije do finalnog reza.">Short on time, or need it done properly? We take your idea all the way, from the first build to the final cut.</p>
+        <ul class="ticks">
+          <li data-hr="Web stranice, alati i automatizacije">Websites, tools and automations</li>
+          <li data-hr="Lokalni AI na tvom računalu ili serveru">Local AI on your own machine or server</li>
+          <li data-hr="Kompletna AI video produkcija">Full AI video production</li>
+        </ul>
+        <span class="door-cta"><span data-hr="Pogledaj što radimo">See what we build</span> <span class="arrow">↗</span></span>
       </a>
     </div>
   </section>
 
+  <!-- Course -->
+  <section class="block" id="course">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="mono" data-hr="01 — Tečaj">01 — The course</span>
+        <h2 data-hr="Sve što ti treba za početak. <span class=&quot;muted&quot;>Ništa viška.</span>">Everything you need to start. <span class="muted">Nothing you don't.</span></h2>
+      </div>
+      <ol class="modules reveal">
+        <li><span class="mono">01</span><div><h3 data-hr="Kako AI zapravo radi">How AI actually works</h3><p data-hr="U čemu su današnji modeli odlični, gdje griješe i kako odabrati pravi.">What today's models are great at, where they fail, and how to pick the right one.</p></div><span class="tag mono" data-hr="Temelji">Foundations</span></li>
+        <li><span class="mono">02</span><div><h3 data-hr="Promptovi koji rade">Prompting that works</h3><p data-hr="Daj modelu manje slobode, mijenjaj jednu stvar odjednom i dobij ono što si htio.">Give the model less freedom, change one thing at a time, and get the result you meant.</p></div><span class="tag mono" data-hr="Temelji">Foundations</span></li>
+        <li><span class="mono">03</span><div><h3 data-hr="Slike s dosljednim izgledom">Images with a consistent look</h3><p data-hr="Likovi, ključni kadrovi i vizuali brenda koji ostaju isti od slike do slike.">Characters, keyframes and brand visuals that stay the same from one image to the next.</p></div><span class="tag mono" data-hr="Stvaranje">Create</span></li>
+        <li><span class="mono">04</span><div><h3>AI video</h3><p data-hr="Kadrovi, pokreti kamere i montaža. Kako film od 20 sekundi nastaje od ideje do exporta.">Shots, camera moves and editing. How a 20-second film goes from idea to export.</p></div><span class="tag mono" data-hr="Stvaranje">Create</span></li>
+        <li><span class="mono">05</span><div><h3 data-hr="Izrada s AI-jem">Building with AI</h3><p data-hr="Web stranice, mali alati i automatizacije koje ti štede sate svaki tjedan.">Websites, small tools and automations that save you hours every week.</p></div><span class="tag mono" data-hr="Izrada">Build</span></li>
+        <li><span class="mono">06</span><div><h3 data-hr="Tvoj prvi projekt">Your first project</h3><p data-hr="Spoji sve naučeno i napravi nešto stvarno što možeš pokazati drugima.">Put it all together and ship something real that you can show people.</p></div><span class="tag mono" data-hr="Isporuka">Ship</span></li>
+      </ol>
+      <div class="course-foot reveal">
+        <div class="facts3">
+          <div><b data-hr="Za početnike">For beginners</b><span class="muted" data-hr="Krećeš od nule. Objašnjavamo svaki korak.">Start from zero. We explain every step.</span></div>
+          <div><b data-hr="Pravi alati">Real tools</b><span class="muted" data-hr="Isti alati koje koristimo na projektima.">The same tools we use on client work.</span></div>
+          <div><b data-hr="Tvojim tempom">Your own pace</b><span class="muted" data-hr="Učiš kad tebi odgovara.">Learn when it suits you.</span></div>
+        </div>
+        <a class="btn" href="mailto:rndr.contact@gmail.com?subject=arhik%20course"><span data-hr="Prijavi se na tečaj">Join the course</span> <span class="arrow">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statement -->
+  <section class="statement on-dark">
+    <div class="wrap">
+      <p class="big" id="statement" data-hr="Većina ljudi priča o AI-ju. <span>Mi s njim radimo svaki dan.</span> Tečaj je ono što smo naučili. <span>Projekti su ono što s tim radimo.</span>">Most people talk about AI. <span>We ship with it every day.</span> The course is what we've learned. <span>Our projects are what we do with it.</span></p>
+    </div>
+  </section>
+
+  <!-- Done for you -->
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="mono" data-hr="02 — Radimo za tebe">02 — Done for you</span>
+        <h2 data-hr="Od izrade projekata do kompletne video produkcije.">From building projects to full video production.</h2>
+      </div>
+      <ol class="srows reveal">
+        <li>
+          <span class="mono">A</span>
+          <h3 data-hr="AI projekti">AI projects</h3>
+          <p data-hr="Web stranice, aplikacije i alati, brzo izrađeni s AI-jem i dorađeni ručno.">Websites, apps and tools, built fast with AI and finished by hand.</p>
+          <ul><li data-hr="Web stranice">Websites</li><li data-hr="Aplikacije">Web apps</li><li data-hr="Interni alati">Internal tools</li></ul>
+        </li>
+        <li>
+          <span class="mono">B</span>
+          <h3 data-hr="Automatizacije">Automations</h3>
+          <p data-hr="AI pomoćnici koji rade dosadne poslove i povezuju aplikacije koje već koristiš.">AI helpers that do the repeat work and connect the apps you already use.</p>
+          <ul><li data-hr="Agenti">Agents</li><li data-hr="Tokovi rada">Workflows</li><li data-hr="Chatbotovi">Chatbots</li></ul>
+        </li>
+        <li>
+          <span class="mono">C</span>
+          <h3 data-hr="Lokalni AI i hosting">Local AI setup &amp; hosting</h3>
+          <p data-hr="Privatni AI koji radi na tvom računalu ili serveru. Postavimo ga, hostamo i održavamo. Tvoji podaci ne izlaze iz kuće.">Private AI that runs on your own machine or server. We set it up, host it and keep it running. Your data never leaves the building.</p>
+          <ul><li data-hr="Lokalni modeli">Local models</li><li data-hr="Privatni hosting">Private hosting</li><li data-hr="Podrška">Support</li></ul>
+        </li>
+        <li>
+          <span class="mono">D</span>
+          <h3 data-hr="Brend i sadržaj">Brand &amp; content</h3>
+          <p data-hr="Ključni vizuali, likovi, plakati i objave s istim izgledom posvuda.">Key art, characters, posters and posts that share one look everywhere.</p>
+          <ul><li data-hr="Ključni vizuali">Key art</li><li data-hr="Likovi">Characters</li><li data-hr="Društvene mreže">Social</li></ul>
+        </li>
+        <li>
+          <span class="mono">E</span>
+          <h3 data-hr="Kompletna video produkcija">Full video production</h3>
+          <p data-hr="Scenarij, likovi, kadrovi, animacija, zvuk i finalni rez. Svaka riječ na ekranu provjerena kadar po kadar.">Script, characters, shots, motion, sound and the final cut. Every word on screen checked frame by frame.</p>
+          <ul><li data-hr="Launch filmovi">Launch films</li><li data-hr="Reklame">Ads</li><li data-hr="Promo videi">Product promos</li></ul>
+        </li>
+      </ol>
+      <div class="steps light reveal">
+        <div class="step"><span class="mono">01</span><h3 data-hr="Pošalji ideju">Tell us the idea</h3><p data-hr="Napiši nam što trebaš, rok i gdje će se koristiti.">Email us what you need, the deadline and where it will live.</p></div>
+        <div class="step"><span class="mono">02</span><h3 data-hr="Isplaniramo">We plan it</h3><p data-hr="Dobiješ jasan plan i cijenu prije nego što išta krene.">You get a clear plan and a price before anything starts.</p></div>
+        <div class="step"><span class="mono">03</span><h3 data-hr="Izradimo">We build it</h3><p data-hr="Prvo izgled i struktura, onda izrada, uz provjere usput.">Look and structure first, then the build, with check-ins along the way.</p></div>
+        <div class="step"><span class="mono">04</span><h3 data-hr="Isporučimo">We ship it</h3><p data-hr="Provjereno od početka do kraja, predano i pušteno gdje treba.">Checked end to end, delivered, and live where it needs to be.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
   <section class="block" id="work" style="padding-top:0">
     <div class="wrap">
       <div class="head reveal">
-        <span class="mono">01 — Selected work</span>
-        <h2>One film at a time, finished to the last frame.</h2>
+        <span class="mono" data-hr="03 — Radovi">03 — Selected work</span>
+        <h2 data-hr="Napravio arhik.">Built by arhik.</h2>
       </div>
-      <div class="work-grid">
-        <a class="card reveal" href="work/minex-seedplex.html">
-          <div class="frame"><img src="assets/work/minex-seedplex/still-ui.jpg" alt="A voxel oak tree with an interface card showing items sold for USDC" loading="lazy"></div>
-          <div class="card-info">
-            <div><h3>MineX × Seedplex <span class="arrow">↗</span></h3><span class="muted">Launch film for a raise on Seedplex</span></div>
-            <span class="tags mono">AI film · Motion<br>16:9 · 22 s</span>
-          </div>
-        </a>
-        <div class="card next reveal">
-          <div class="placeholder">
-            <div>
-              <svg viewBox="22 36 142 152" aria-hidden="true"><circle cx="86" cy="112" r="50" fill="none" stroke="currentColor" stroke-width="28"/><path d="M150,50 V174" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round"/></svg>
-              <span class="mono">Next film in production</span>
-            </div>
-          </div>
+      <a class="frame big-frame reveal" href="work/minex-seedplex.html" aria-label="MineX × Seedplex">
+        <video src="assets/work/minex-seedplex/loop.mp4" poster="assets/work/minex-seedplex/poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+        <div class="scrim"></div>
+        <div class="meta">
+          <div><span class="mono" style="opacity:.7">Launch film · 16:9 · 22 s</span><b>MineX × Seedplex</b></div>
+          <span class="play"><i></i><span class="lbl" data-hr="Pogledaj film">Watch the film</span></span>
         </div>
+      </a>
+      <div class="work-row reveal">
+        <a href="work/minex-seedplex.html" class="work-link"><span data-hr="Pročitaj kako je nastao">Read how it was made</span><span class="arrow">↗</span></a>
+        <span class="muted mono" data-hr="Uskoro još radova">More work coming soon</span>
       </div>
     </div>
   </section>
 
-  <section class="block" id="studio">
-    <div class="wrap">
-      <div class="head reveal">
-        <span class="mono">02 — Studio</span>
-        <h2>A small studio for big-looking work. <span class="muted">Three things, done properly.</span></h2>
-      </div>
-      <div class="services reveal">
-        <div class="service">
-          <span class="mono">A / Film</span>
-          <h3>AI film</h3>
-          <p>Short films, ads and launch videos. Script, characters, keyframes, shots and the final cut.</p>
-          <ul><li>Launch films</li><li>Ads</li><li>Short films</li><li>Characters</li></ul>
-        </div>
-        <div class="service">
-          <span class="mono">B / Motion</span>
-          <h3>Motion &amp; product promo</h3>
-          <p>Clean interface animation and kinetic type, built in code so every word on screen is exactly right.</p>
-          <ul><li>Product promos</li><li>UI motion</li><li>Kinetic type</li><li>Sound design</li></ul>
-        </div>
-        <div class="service">
-          <span class="mono">C / Visuals</span>
-          <h3>Brand visuals</h3>
-          <p>Key art, character sheets, posters and social images that share one look across every format.</p>
-          <ul><li>Key art</li><li>Character sheets</li><li>Posters</li><li>Social</li></ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block on-dark" id="process">
-    <div class="wrap">
-      <div class="head reveal">
-        <span class="mono">03 — Process</span>
-        <h2>From a brief to a finished film in days, not months.</h2>
-      </div>
-      <div class="steps reveal">
-        <div class="step"><span class="mono">01</span><h3>Brief &amp; script</h3><p>We agree on the story, the length and every line that appears on screen.</p></div>
-        <div class="step"><span class="mono">02</span><h3>Look &amp; keyframes</h3><p>Characters and key frames come first, so the look is locked before a single shot moves.</p></div>
-        <div class="step"><span class="mono">03</span><h3>Shots</h3><p>Each shot is generated from those frames and directed until it holds together, cut to cut.</p></div>
-        <div class="step"><span class="mono">04</span><h3>Finish</h3><p>Edit, sound, type and colour. Then a frame-by-frame check before anything ships.</p></div>
-      </div>
-      <div class="principle reveal">
-        <span class="mono muted">House rule</span>
-        <blockquote>AI never writes the words on screen. <span>We set every letter ourselves, so the spelling is right in every frame.</span></blockquote>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
+  <!-- Final CTA -->
+  <section class="contact on-dark" id="contact">
     <div class="wrap reveal">
       <svg class="symbol" viewBox="22 36 142 152" aria-hidden="true"><circle cx="86" cy="112" r="50" fill="none" stroke="currentColor" stroke-width="28"/><path d="M150,50 V174" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round"/></svg>
-      <h2>Have a film in mind?</h2>
-      <p>Tell us the idea, the deadline and where it will run. We reply with a plan and a price.</p>
-      <div class="cta"><a class="btn" href="mailto:rndr.contact@gmail.com?subject=New%20project%20for%20arhik">Start a project <span class="arrow">↗</span></a></div>
+      <h2 data-hr="Budućnost se neće sama izgraditi.">The future won't build itself.</h2>
+      <p data-hr="Nauči uz tečaj ili prepusti nama. Kako god, kreni danas.">Learn it with the course, or hand it to us. Either way, start today.</p>
+      <div class="cta">
+        <a class="btn" href="#course"><span data-hr="Kreni s tečajem">Start the course</span> <span class="arrow">↗</span></a>
+        <a class="btn ghost" href="mailto:rndr.contact@gmail.com?subject=New%20project%20for%20arhik" data-hr="Pokreni projekt">Start a project</a>
+      </div>
       <a class="mail" href="mailto:rndr.contact@gmail.com">rndr.contact@gmail.com</a>
     </div>
   </section>
 </main>
 
-<footer>
+<footer class="big-foot">
   <div class="wrap">
-    <a href="#top" class="logo" aria-label="arhik"><svg viewBox="22 36 537.1 152" aria-hidden="true"><circle cx="86" cy="112" r="50" fill="none" stroke="currentColor" stroke-width="28"/><path d="M150,50 V174" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round"/><g transform="translate(260.6,56)"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0.00,0)"><circle cx="35.0" cy="65.0" r="30.5"/><path d="M65.5,34.5 V95.5"/></g><g transform="translate(88.00,0)"><path d="M4.5,34.5 V95.5"/><path d="M4.5,61.5 A27,27 0 0 1 31.5,34.5"/></g><g transform="translate(144.00,0)"><path d="M4.5,4.5 V95.5"/><path d="M4.5,59.5 A25,25 0 0 1 54.5,59.5 V95.5"/></g><g transform="translate(221.00,0)"><path d="M4.5,34.5 V95.5"/><circle cx="4.5" cy="14" r="5.175" fill="currentColor" stroke="none"/></g><g transform="translate(248.00,0)"><path d="M4.5,4.5 V95.5"/><path d="M5.5,74 L44,34.5"/><path d="M22,57 L46,95.5"/></g></g></g></svg></a>
-    <nav><a href="#work">Work</a><a href="#studio">Studio</a><a href="mailto:rndr.contact@gmail.com">Email</a></nav>
-    <span>© 2026 arhik</span>
+    <div class="foot-row">
+      <nav><a href="#course" data-hr="Tečaj">Course</a><a href="#services" data-hr="Usluge">Services</a><a href="#work" data-hr="Radovi">Work</a><a href="mailto:rndr.contact@gmail.com">Email</a></nav>
+      <span data-hr="© 2026 arhik · Ovaj web je napravljen s AI-jem">© 2026 arhik · This site was built with AI</span>
+    </div>
+    <svg class="giant" viewBox="22 36 537.1 152" aria-hidden="true"><circle cx="86" cy="112" r="50" fill="none" stroke="currentColor" stroke-width="28"/><path d="M150,50 V174" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round"/><g transform="translate(260.6,56)"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0.00,0)"><circle cx="35.0" cy="65.0" r="30.5"/><path d="M65.5,34.5 V95.5"/></g><g transform="translate(88.00,0)"><path d="M4.5,34.5 V95.5"/><path d="M4.5,61.5 A27,27 0 0 1 31.5,34.5"/></g><g transform="translate(144.00,0)"><path d="M4.5,4.5 V95.5"/><path d="M4.5,59.5 A25,25 0 0 1 54.5,59.5 V95.5"/></g><g transform="translate(221.00,0)"><path d="M4.5,34.5 V95.5"/><circle cx="4.5" cy="14" r="5.175" fill="currentColor" stroke="none"/></g><g transform="translate(248.00,0)"><path d="M4.5,4.5 V95.5"/><path d="M5.5,74 L44,34.5"/><path d="M22,57 L46,95.5"/></g></g></g></svg>
   </div>
 </footer>
 

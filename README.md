@@ -1,6 +1,6 @@
 # arhik.com
 
-Website for **arhik**, an AI film and visual studio. Static HTML/CSS/JS, served by GitHub Pages.
+Website for **arhik**: an AI course, plus done-for-you AI builds, local AI hosting and video production. Static HTML/CSS/JS, served by GitHub Pages.
 
 - `index.html` home page
 - `work/<project>.html` one page per project
