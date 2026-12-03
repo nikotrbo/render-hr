@@ -426,3 +426,30 @@ html[data-lang="en"] .lang [data-set-lang="en"], html[data-lang="hr"] .lang [dat
 @media (max-width: 900px) { .srows > li { grid-template-columns: 32px 1fr; } }
 .hero-mark { width: min(24vw, 340px); top: clamp(120px, 12vw, 180px); }
 @media (max-width: 1100px) { .hero-mark { width: 54vw; right: -14vw; top: 24px; opacity: .3; } }
+
+/* =========================================================
+   v4 — probAI purple pop
+   ========================================================= */
+:root { --pop: #7B3FF6; --pop-soft: #F1EAFF; }
+.probai { font-family: 'Unbounded', 'Arial Black', sans-serif; font-weight: 800; letter-spacing: -0.01em; color: var(--pop); line-height: 1; }
+.probai i { font-style: normal; }
+.course-title { display: flex; align-items: baseline; gap: 14px; grid-column: 2; }
+.course-title .probai { font-size: clamp(40px, 5.4vw, 76px); letter-spacing: -0.03em; }
+.course-title .mono { color: var(--pop); }
+.head:has(.course-title) h2 { grid-column: 2; }
+@media (max-width: 820px) { .course-title { grid-column: 1; } .head:has(.course-title) h2 { grid-column: 1; } }
+.door-brand { display: flex; align-items: center; gap: 12px; }
+.door-brand .probai { font-size: 22px; }
+.door:not(.dark):hover { box-shadow: inset 0 0 0 1.5px var(--pop); }
+.door:not(.dark) .ticks li::before { background: var(--pop); opacity: 1; }
+.door:not(.dark) .door-cta { color: var(--pop); }
+.btn.pop { background: var(--pop); color: #fff; }
+.btn.pop:hover { box-shadow: 0 10px 30px -10px var(--pop); }
+.price { font-family: 'Unbounded', sans-serif; font-weight: 800; color: var(--pop); }
+.facts3 { gap: clamp(20px, 3vw, 44px); }
+.modules li:hover h3 { color: var(--pop); }
+.modules li:hover .mono:first-child { color: var(--pop); }
+.who.learn { box-shadow: inset 0 0 0 1px var(--pop); color: var(--pop); }
+.path.in li:nth-child(1) .node { background: var(--pop); box-shadow: inset 0 0 0 1.5px var(--pop); }
+.marquee span.p { color: var(--pop); }
+.hero .dot { background: var(--pop); }
