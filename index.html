@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title data-hr="arhik — Gradimo budućnost s AI-em">arhik — Building the future with AI</title>
 <meta name="description" content="arhik builds the future with AI: AI projects and full video production, with private local AI coming soon. Plus probAI, where anyone learns the basics." data-hr="arhik gradi budućnost s AI-em: AI projekti i kompletna video produkcija, a privatni lokalni AI stiže uskoro. Uz to probAI, gdje svatko nauči osnove.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#0a0a0a">
 <meta property="og:title" content="arhik — Building the future with AI">
 <meta property="og:description" content="AI projects and full video production, from the first idea to the final cut.">
 <meta property="og:image" content="assets/brand/og.png">
@@ -16,238 +16,276 @@
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Unbounded:wght@800&display=swap" rel="stylesheet">
-<script>try{if(!sessionStorage.getItem("arhik-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("has-intro");sessionStorage.setItem("arhik-intro","1")}}catch(e){}</script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
 <script src="assets/lang.js"></script>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
 </head>
 <body>
-<div class="intro" aria-hidden="true"><svg viewBox="22 36 142 152"><circle cx="86" cy="112" r="50"/><path d="M150,50 V174"/></svg></div>
-<div class="cursor" aria-hidden="true"></div>
+
+<!-- Promo bar -->
+<a class="promo" href="work/monument.html">
+  <span class="promo-tag mono" data-hr="Novo">New</span>
+  <span class="promo-txt" data-hr="Spomenik, naš novi brend film">Monument, our brand film made with AI</span>
+  <span class="promo-go"><span data-hr="Pogledaj">Watch</span> <span class="arrow">→</span></span>
+</a>
 
 <header class="nav" id="nav">
   <div class="wrap">
     <a href="#top" class="logo" aria-label="arhik"><svg viewBox="22 36 542 152" aria-hidden="true"><circle cx="86" cy="112" r="50" fill="none" stroke="currentColor" stroke-width="28"/><path d="M150,50 V174" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round"/><g transform="translate(260.6,56)"><g fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0.00,0)"><circle cx="35.0" cy="65.0" r="30.5"/><path d="M65.5,34.5 V95.5"/></g><g transform="translate(88.00,0)"><path d="M4.5,34.5 V95.5"/><path d="M4.5,61.5 A27,27 0 0 1 31.5,34.5"/></g><g transform="translate(144.00,0)"><path d="M4.5,4.5 V95.5"/><path d="M4.5,59.5 A25,25 0 0 1 54.5,59.5 V95.5"/></g><g transform="translate(221.00,0)"><path d="M4.5,34.5 V95.5"/><circle cx="4.5" cy="14" r="8" fill="currentColor" stroke="none"/></g><g transform="translate(248.00,0)"><path d="M4.5,4.5 V95.5"/><path d="M5.5,74 L44,34.5"/><path d="M22,57 L46,95.5"/></g></g></g></svg></a>
     <nav class="nav-links">
-      <a href="#services" data-hr="Usluge">Services</a>
-      <a href="#work" data-hr="Radovi">Work</a>
+      <a class="hide-m" href="#services" data-hr="Usluge">Services</a>
+      <a class="hide-m" href="#work" data-hr="Radovi">Work</a>
+      <a class="hide-m" href="#probai">probAI</a>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" data-set-lang="en" aria-label="English">EN</button>
         <button type="button" data-set-lang="hr" aria-label="Hrvatski">HR</button>
-        <i></i>
       </div>
-      <a class="btn-probai sm" href="https://claude.ai/artifact/JEE5M4aGViHthUP4D3KjKq" target="_blank" rel="noopener" aria-label="probAI"><span class="probai">prob<i>AI</i></span><span class="arrow">↗</span></a>
-      <a class="btn" href="mailto:rndr.contact@gmail.com?subject=New%20project%20for%20arhik" data-hr="Pokreni projekt">Start a project</a>
+      <a class="btn acc sm" href="mailto:rndr.contact@gmail.com?subject=New%20project%20for%20arhik"><span data-hr="Pokreni projekt">Start a project</span></a>
     </nav>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- Hero -->
-  <section class="hero">
-    <svg class="hero-mark" viewBox="0 0 400 420" aria-hidden="true">
-      <circle class="ring r1" cx="170" cy="250" r="150"/>
-      <circle class="ring r2" cx="170" cy="250" r="96"/>
-      <rect class="stem" x="324" y="52" width="58" height="350" rx="29"/>
-      <circle class="orbit" cx="170" cy="250" r="123"/>
-      <g class="sat"><circle cx="170" cy="127" r="6"/></g>
-    </svg>
+  <!-- Hero: two banners + big promo card -->
+  <section class="sec hero">
     <div class="wrap">
-      <div class="eyebrow mono"><span class="dot"></span><span data-hr="Gradimo budućnost s AI-em">Building the future with AI</span></div>
-      <h1 class="h-hero">
-        <span class="line"><span data-hr="Gradimo budućnost.">We build the future.</span></span>
-        <span class="line"><span class="soft" data-hr="S AI-em.">With AI.</span></span>
-      </h1>
-      <div class="hero-foot reveal">
-        <p data-hr="arhik gradi AI projekte i kompletne video produkcije, od prve ideje do finalnog reza. Privatni lokalni AI stiže uskoro. A uz probAI svakoga naučimo osnove.">arhik builds AI projects and full video productions, from the first idea to the final cut. Private local AI is coming soon. And with probAI, we teach anyone the basics.</p>
+      <div class="banners">
+        <a class="banner" href="work/monument.html">
+          <video src="assets/work/monument/loop.mp4" poster="assets/work/monument/poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+          <span class="b-chip mono" data-hr="Brend film">Brand film</span>
+          <span class="b-title" data-hr="Spomenik">Monument</span>
+        </a>
+        <a class="banner" href="#formats">
+          <video src="assets/home/v2.mp4" poster="assets/home/v2.jpg" autoplay muted loop playsinline preload="metadata"></video>
+          <span class="b-chip mono">9:16 · 16:9 · 21:9</span>
+          <span class="b-title" data-hr="Svaki format">Every format</span>
+        </a>
+      </div>
+
+      <div class="promo-card">
+        <div class="pc-glow" aria-hidden="true"></div>
+        <svg class="pc-mark" viewBox="22 36 142 152" aria-hidden="true"><circle class="orb" cx="86" cy="112" r="64"/><circle class="r1" cx="86" cy="112" r="50" pathLength="100"/><circle class="r2" cx="86" cy="112" r="25" pathLength="100"/><path class="st" d="M150,50 V174" pathLength="100"/><g class="sat"><circle cx="86" cy="48" r="3"/></g></svg>
+        <span class="pill mono"><span class="dot"></span><span data-hr="Gradimo budućnost s AI-em">Building the future with AI</span></span>
+        <h1 class="display">
+          <span data-hr="Gradimo budućnost.">We build the future.</span>
+          <span class="acc-t" data-hr="S AI-em.">With AI.</span>
+        </h1>
+        <p class="lead" data-hr="AI projekti, automatizacije i kompletna video produkcija, od prve ideje do finalnog reza.">AI projects, automations and full video production, from the first idea to the final cut.</p>
         <div class="cta">
-          <a class="btn big" href="mailto:rndr.contact@gmail.com?subject=New%20project%20for%20arhik"><span data-hr="Pokreni projekt">Start a project</span> <span class="arrow">↗</span></a>
-          <a class="btn-probai" href="https://claude.ai/artifact/JEE5M4aGViHthUP4D3KjKq" target="_blank" rel="noopener"><span class="probai">prob<i>AI</i></span><span class="arrow">↗</span></a>
-        </div>
-      </div>
-
-      <div class="path reveal" id="path">
-        <div class="path-track"><i class="path-fill"></i></div>
-        <ol class="path-stops">
-          <li><span class="node"></span><span class="mono">01</span><b data-hr="Osnove">The basics</b><span class="muted" data-hr="Kako AI radi i kako ga koristiti">How AI works and how to use it</span></li>
-          <li><span class="node"></span><span class="mono">02</span><b data-hr="Pravi projekti">Real projects</b><span class="muted" data-hr="Web, alati i automatizacije">Sites, tools and automations</span></li>
-          <li><span class="node"></span><span class="mono">03</span><b data-hr="Puna produkcija">Full production</b><span class="muted" data-hr="Filmovi, reklame i promo videi">Films, ads and launch videos</span></li>
-        </ol>
-        <div class="path-who">
-          <span class="who learn mono" data-hr="Učiš uz probAI">Learn with probAI</span>
-          <span class="who build mono" data-hr="arhik gradi">arhik builds it</span>
+          <a class="btn acc" href="mailto:rndr.contact@gmail.com?subject=New%20project%20for%20arhik"><span data-hr="Pokreni projekt">Start a project</span> <span class="arrow">↗</span></a>
+          <a class="btn ghost" href="#work"><span data-hr="Pogledaj radove">See the work</span></a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Marquee -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span class="o" data-hr="Gradi">Build</span><span data-hr="Hostaj">Host</span><span class="o" data-hr="Snimaj">Film</span><span data-hr="Isporuči">Ship</span><span class="o">arhik</span><span class="p" data-hr="Nauči">Learn</span>
-      <span class="o" data-hr="Gradi">Build</span><span data-hr="Hostaj">Host</span><span class="o" data-hr="Snimaj">Film</span><span data-hr="Isporuči">Ship</span><span class="o">arhik</span><span class="p" data-hr="Nauči">Learn</span>
-    </div>
-  </div>
-
-  <!-- Two doors -->
-  <section class="doors-wrap">
-    <div class="wrap doors lead">
-      <a class="door dark reveal" href="#services">
-        <span class="mono muted">arhik</span>
-        <h2 data-hr="Majstorski dio radimo mi.">We do the mastering.</h2>
-        <p data-hr="Tvoju ideju vodimo do kraja, od prve verzije do finalnog reza. Brzo, precizno i bez kompromisa u izgledu.">We take your idea all the way, from the first build to the final cut. Fast, precise, and with no compromise on how it looks.</p>
-        <ul class="ticks">
-          <li data-hr="Web stranice, alati i automatizacije">Websites, tools and automations</li>
-          <li data-hr="Lokalni AI na tvom računalu <span class=&quot;soon&quot;>Uskoro</span>">Local AI on your own machine <span class="soon">Coming soon</span></li>
-          <li data-hr="Kompletna AI video produkcija">Full AI video production</li>
-        </ul>
-        <span class="door-cta"><span data-hr="Pogledaj što radimo">See what we build</span> <span class="arrow">↗</span></span>
-      </a>
-      <a class="door reveal" href="#probai">
-        <span class="door-brand"><span class="probai">prob<i>AI</i></span></span>
-        <h2 data-hr="Nauči osnove AI-a.">Learn the basics of AI.</h2>
-        <p data-hr="Interaktivne lekcije koje te vode od prvih koraka do pametne i sigurne uporabe AI-a. U svakoj nešto stvarno napraviš u svom chatbotu.">Interactive lessons that take you from the first steps to using AI smartly and safely. In each one you make something real in your own chatbot.</p>
-        <ul class="ticks">
-          <li data-hr="6 interaktivnih lekcija, oko sat vremena">6 interactive lessons, about an hour</li>
-          <li data-hr="Upiti, slike, sigurnost i stvarni zadaci">Prompts, images, safety and real tasks</li>
-          <li data-hr="Na kraju projekt i potvrda o završetku">Finish with a project and a certificate</li>
-        </ul>
-        <span class="door-cta"><span data-hr="Pogledaj što ćeš naučiti">See what you'll learn</span> <span class="arrow">↗</span></span>
-      </a>
-    </div>
-  </section>
-
-  <!-- Done for you -->
-  <section class="block" id="services">
+  <!-- Services: tool cards -->
+  <section class="sec" id="services">
     <div class="wrap">
-      <div class="head reveal">
-        <span class="mono" data-hr="01 — Što radimo">01 — What we do</span>
-        <h2 data-hr="Od izrade projekata do kompletne video produkcije.">From building projects to full video production.</h2>
-      </div>
-      <ol class="srows reveal">
-        <li>
-          <span class="mono">A</span>
-          <h3 data-hr="AI projekti">AI projects</h3>
-          <p data-hr="Web stranice, aplikacije i alati, brzo izrađeni s AI-em i dorađeni ručno.">Websites, apps and tools, built fast with AI and finished by hand.</p>
-          <ul><li data-hr="Web stranice">Websites</li><li data-hr="Aplikacije">Web apps</li><li data-hr="Interni alati">Internal tools</li></ul>
-        </li>
-        <li>
-          <span class="mono">B</span>
-          <h3 data-hr="Automatizacije">Automations</h3>
-          <p data-hr="AI pomoćnici koji rade dosadne poslove i povezuju aplikacije koje već koristiš.">AI helpers that do the repeat work and connect the apps you already use.</p>
-          <ul><li data-hr="Agenti">Agents</li><li data-hr="Tokovi rada">Workflows</li><li data-hr="Chatbotovi">Chatbots</li></ul>
-        </li>
-        <li class="is-soon">
-          <span class="mono">C</span>
-          <h3><span data-hr="Lokalni AI i hosting">Local AI setup &amp; hosting</span> <span class="soon" data-hr="Uskoro">Coming soon</span></h3>
-          <p><span data-hr="Privatni AI koji će raditi na tvom računalu ili serveru. Postavit ćemo ga, hostati i održavati, a tvoji podaci neće izlaziti iz kuće.">Private AI that will run on your own machine or server. We'll set it up, host it and keep it running, and your data never leaves the building.</span> <a class="notify" href="mailto:rndr.contact@gmail.com?subject=Local%20AI%20waitlist"><span data-hr="Javi mi kad krene">Tell me when it's live</span> <span class="arrow">↗</span></a></p>
-          <ul><li data-hr="Lokalni modeli">Local models</li><li data-hr="Privatni hosting">Private hosting</li><li data-hr="Podrška">Support</li></ul>
-        </li>
-        <li>
-          <span class="mono">D</span>
-          <h3 data-hr="Brend i sadržaj">Brand &amp; content</h3>
-          <p data-hr="Ključni vizuali, likovi, plakati i objave s istim izgledom posvuda.">Key art, characters, posters and posts that share one look everywhere.</p>
-          <ul><li data-hr="Ključni vizuali">Key art</li><li data-hr="Likovi">Characters</li><li data-hr="Društvene mreže">Social</li></ul>
-        </li>
-        <li>
-          <span class="mono">E</span>
-          <h3 data-hr="Kompletna video produkcija">Full video production</h3>
-          <p data-hr="Scenarij, likovi, kadrovi, animacija, zvuk i finalni rez. Svaka riječ na ekranu provjerena kadar po kadar.">Script, characters, shots, motion, sound and the final cut. Every word on screen checked frame by frame.</p>
-          <ul><li data-hr="Launch filmovi">Launch films</li><li data-hr="Reklame">Ads</li><li data-hr="Promo videi">Product promos</li></ul>
-        </li>
-      </ol>
-      <div class="steps light reveal">
-        <div class="step"><span class="mono">01</span><h3 data-hr="Pošalji ideju">Tell us the idea</h3><p data-hr="Napiši nam što trebaš, rok i gdje će se koristiti.">Email us what you need, the deadline and where it will live.</p></div>
-        <div class="step"><span class="mono">02</span><h3 data-hr="Isplaniramo">We plan it</h3><p data-hr="Dobiješ jasan plan i cijenu prije nego što išta krene.">You get a clear plan and a price before anything starts.</p></div>
-        <div class="step"><span class="mono">03</span><h3 data-hr="Izradimo">We build it</h3><p data-hr="Prvo izgled i struktura, onda izrada, uz provjere usput.">Look and structure first, then the build, with check-ins along the way.</p></div>
-        <div class="step"><span class="mono">04</span><h3 data-hr="Isporučimo">We ship it</h3><p data-hr="Provjereno od početka do kraja, predano i pušteno gdje treba.">Checked end to end, delivered, and live where it needs to be.</p></div>
+      <div class="tools">
+        <a class="tool" href="mailto:rndr.contact@gmail.com?subject=AI%20project">
+          <span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+          <b data-hr="AI projekti">AI projects</b>
+          <span class="t-sub" data-hr="Web stranice, aplikacije i alati">Websites, apps and tools</span>
+        </a>
+        <a class="tool" href="mailto:rndr.contact@gmail.com?subject=Automation">
+          <span class="ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 6h7M18 8.5v7M7.8 7.8l8.4 8.4"/></svg></span>
+          <b data-hr="Automatizacije">Automations</b>
+          <span class="t-sub" data-hr="Agenti, tokovi rada, chatbotovi">Agents, workflows, chatbots</span>
+        </a>
+        <a class="tool" href="mailto:rndr.contact@gmail.com?subject=Video%20production">
+          <span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="M16 10.5 21 8v8l-5-2.5"/></svg></span>
+          <b data-hr="Video produkcija">Video production</b>
+          <span class="t-sub" data-hr="Filmovi, reklame, promo videi">Films, ads, product promos</span>
+        </a>
+        <a class="tool" href="mailto:rndr.contact@gmail.com?subject=Brand%20and%20content">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span>
+          <b data-hr="Brend i sadržaj">Brand &amp; content</b>
+          <span class="t-sub" data-hr="Ključni vizuali, likovi, objave">Key art, characters, social</span>
+        </a>
+        <a class="tool soon" href="mailto:rndr.contact@gmail.com?subject=Local%20AI%20waitlist">
+          <span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M8 7.5h.01M8 16.5h.01"/></svg></span>
+          <b data-hr="Lokalni AI i hosting">Local AI &amp; hosting</b>
+          <span class="t-sub"><span class="tag-soon mono" data-hr="Uskoro">Coming soon</span></span>
+        </a>
+        <a class="tool pp" href="https://claude.ai/artifact/JEE5M4aGViHthUP4D3KjKq" target="_blank" rel="noopener">
+          <span class="ic"><span class="probai">p<i>AI</i></span></span>
+          <b><span class="probai">prob<i>AI</i></span></b>
+          <span class="t-sub" data-hr="Nauči osnove AI-a">Learn the basics of AI</span>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- Work -->
-  <section class="block" id="work" style="padding-top:0">
+  <!-- Featured film -->
+  <section class="sec" id="work">
     <div class="wrap">
-      <div class="head reveal">
-        <span class="mono" data-hr="02 — Radovi">02 — Selected work</span>
-        <h2 data-hr="Napravio arhik.">Built by arhik.</h2>
-      </div>
-      <div class="bleed"><a class="frame big-frame" href="work/monument.html" aria-label="Monument">
+      <a class="feature" href="work/monument.html" aria-label="Monument">
         <video src="assets/work/monument/loop.mp4" poster="assets/work/monument/poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
-        <div class="scrim"></div>
-        <div class="meta">
-          <div><span class="mono" style="opacity:.7" data-hr="Brend film · 21:9">Brand film · 21:9</span><b data-hr="Spomenik">Monument</b></div>
-          <span class="play"><i></i><span class="lbl" data-hr="Pogledaj film">Watch the film</span></span>
+        <div class="f-scrim"></div>
+        <span class="f-badge display" data-hr="Spo<br>menik">Monu<br>ment</span>
+        <div class="f-meta">
+          <span class="mono f-specs" data-hr="Brend film · 21:9 · 17 s">Brand film · 21:9 · 17 s</span>
+          <span class="f-play"><i></i><span data-hr="Pogledaj film">Watch the film</span></span>
         </div>
-      </a></div>
-      <div class="work-row reveal">
-        <a href="work/monument.html" class="work-link"><span data-hr="Pročitaj kako je nastao">Read how it was made</span><span class="arrow">↗</span></a>
-        <span class="muted mono" data-hr="Uskoro još radova">More work coming soon</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Dense grid -->
+  <section class="sec tight">
+    <div class="wrap">
+      <div class="grid">
+        <a href="work/monument.html" class="g"><img src="assets/home/t01.jpg" alt="" loading="lazy"><span class="g-l mono" data-hr="Uvodni kadar">Opening shot</span></a>
+        <a href="work/monument.html" class="g"><img src="assets/home/t02.jpg" alt="" loading="lazy"><span class="g-l mono" data-hr="Detalj">Detail</span></a>
+        <a href="work/monument.html" class="g"><video src="assets/home/tl2.mp4" poster="assets/home/t04.jpg" autoplay muted loop playsinline preload="none"></video><span class="g-l mono" data-hr="Pokret">Motion</span></a>
+        <a href="work/monument.html" class="g"><img src="assets/home/k1.jpg" alt="" loading="lazy"><span class="g-l mono" data-hr="Ključni kadar · početak">Keyframe · start</span></a>
+        <a href="work/monument.html" class="g"><img src="assets/home/t03.jpg" alt="" loading="lazy"><span class="g-l mono" data-hr="Široki plan">Wide</span></a>
+        <a href="work/monument.html" class="g"><img src="assets/home/t05.jpg" alt="" loading="lazy"><span class="g-l mono" data-hr="Nebo se otvara">Sky opens</span></a>
+        <a href="work/monument.html" class="g"><img src="assets/home/t08.jpg" alt="" loading="lazy"><span class="g-l mono" data-hr="Lik">Figure</span></a>
+        <a href="work/monument.html" class="g"><img src="assets/home/t07.jpg" alt="" loading="lazy"><span class="g-l mono" data-hr="Svjetlo">Light</span></a>
+        <a href="work/monument.html" class="g"><video src="assets/home/tl1.mp4" poster="assets/home/t09.jpg" autoplay muted loop playsinline preload="none"></video><span class="g-l mono" data-hr="Zraka">Beam</span></a>
+        <a href="work/monument.html" class="g"><img src="assets/home/t11.jpg" alt="" loading="lazy"><span class="g-l mono" data-hr="Prolaz">Portal</span></a>
+        <a href="work/monument.html" class="g"><img src="assets/home/k2.jpg" alt="" loading="lazy"><span class="g-l mono" data-hr="Ključni kadar · kraj">Keyframe · end</span></a>
+        <a href="work/monument.html" class="g"><img src="assets/home/t12.jpg" alt="" loading="lazy"><span class="g-l mono" data-hr="Završni kadar">Final frame</span></a>
+      </div>
+      <div class="center">
+        <a class="btn acc" href="mailto:rndr.contact@gmail.com?subject=New%20project%20for%20arhik"><span data-hr="Napravimo tvoj">Let's make yours</span> <span class="arrow">↗</span></a>
       </div>
     </div>
   </section>
 
-  <!-- Statement -->
-  <section class="statement on-dark">
+  <!-- Band: process -->
+  <section class="band">
+    <div class="band-art" aria-hidden="true"><svg viewBox="22 36 142 152"><circle cx="86" cy="112" r="50" fill="none" stroke="currentColor" stroke-width="28"/><path d="M150,50 V174" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round"/></svg></div>
     <div class="wrap">
-      <p class="big" id="statement" data-hr="Većina ljudi priča o AI-u. <span>Mi s njim radimo svaki dan.</span> Projekti su ono što s njim gradimo. <span>probAI je ono što smo usput naučili.</span>">Most people talk about AI. <span>We ship with it every day.</span> Our projects are what we build with it. <span>probAI is what we learned along the way.</span></p>
+      <span class="mono kicker" data-hr="Kako radimo">How we work</span>
+      <h2 class="display mid" data-hr="Pošalji ideju.<br><span class=&quot;acc-t&quot;>Mi je vodimo do finalnog reza.</span>">Send the idea.<br><span class="acc-t">We take it to the final cut.</span></h2>
+      <ol class="chips">
+        <li><span class="mono">01</span><span data-hr="Ideja">Idea</span></li>
+        <li><span class="mono">02</span><span data-hr="Plan i cijena">Plan &amp; price</span></li>
+        <li><span class="mono">03</span><span data-hr="Izrada">Build</span></li>
+        <li><span class="mono">04</span><span data-hr="Isporuka">Ship</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Band: numbers -->
+  <section class="band alt">
+    <div class="wrap">
+      <span class="mono kicker acc-t" data-hr="Spomenik u brojkama">Monument in numbers</span>
+      <h2 class="display mid" data-hr="Od dva ključna kadra<br>do gotovog filma.">From two keyframes<br>to a finished film.</h2>
+      <div class="counter">
+        <div><b class="cn" data-to="17">17</b><span class="mono" data-hr="sekundi">seconds</span></div>
+        <i>:</i>
+        <div><b class="cn" data-to="113">113</b><span class="mono" data-hr="kredita">credits</span></div>
+        <i>:</i>
+        <div><b class="cn" data-to="2">2</b><span class="mono" data-hr="ključna kadra">keyframes</span></div>
+      </div>
+      <a class="btn light" href="work/monument.html"><span data-hr="Pročitaj kako je nastao">Read how it was made</span> <span class="arrow">↗</span></a>
+    </div>
+  </section>
+
+  <!-- Raw vs final -->
+  <section class="sec" id="process">
+    <div class="wrap">
+      <div class="row-head">
+        <h2 class="h-sec" data-hr="Od sirovog do finalnog">From raw to final</h2>
+        <div class="seg" role="tablist">
+          <button type="button" role="tab" aria-selected="true" data-src="assets/home/raw.mp4" data-poster="assets/home/raw.jpg" data-hr="Sirovo">Raw</button>
+          <button type="button" role="tab" aria-selected="false" data-src="assets/work/monument/loop.mp4" data-poster="assets/work/monument/poster.jpg" data-hr="Finalno">Final</button>
+        </div>
+      </div>
+      <div class="split">
+        <div class="split-copy">
+          <h3 class="display small" data-hr="Svaki kadar<br>provjeren ručno.">Every frame<br>checked by hand.</h3>
+          <p data-hr="AI daje sirovi materijal. Mi biramo kadrove, slažemo rez, dodajemo zvuk i završnu karticu, i provjeravamo svaku riječ na ekranu.">AI gives us the raw material. We pick the takes, build the cut, add sound and the end card, and check every word on screen.</p>
+          <a class="btn acc" href="mailto:rndr.contact@gmail.com?subject=Video%20production"><span data-hr="Naruči video">Order a video</span> <span class="arrow">↗</span></a>
+        </div>
+        <div class="player">
+          <video id="rawfinal" src="assets/home/raw.mp4" poster="assets/home/raw.jpg" autoplay muted loop playsinline preload="metadata"></video>
+          <span class="p-cap mono" id="rawcap" data-hr="Sirova generacija · prije montaže">Raw generation · before the edit</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Every format -->
+  <section class="sec" id="formats">
+    <div class="wrap">
+      <div class="row-head">
+        <h2 class="h-sec" data-hr="Jedan film, svaki ekran">One film, every screen</h2>
+        <a class="more" href="work/monument.html"><span data-hr="Sve">See all</span> →</a>
+      </div>
+      <div class="rail vrail">
+        <a class="vcard" href="work/monument.html"><video src="assets/home/v1.mp4" poster="assets/home/v1.jpg" autoplay muted loop playsinline preload="none"></video><b data-hr="Reels">Reels</b><span class="mono">9:16</span></a>
+        <a class="vcard" href="work/monument.html"><video src="assets/home/v2.mp4" poster="assets/home/v2.jpg" autoplay muted loop playsinline preload="none"></video><b>TikTok</b><span class="mono">9:16</span></a>
+        <a class="vcard" href="work/monument.html"><video src="assets/home/v3.mp4" poster="assets/home/v3.jpg" autoplay muted loop playsinline preload="none"></video><b>Shorts</b><span class="mono">9:16</span></a>
+        <a class="vcard" href="work/monument.html"><video src="assets/home/v4.mp4" poster="assets/home/v4.jpg" autoplay muted loop playsinline preload="none"></video><b data-hr="Priče">Stories</b><span class="mono">9:16</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- What we build -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="row-head">
+        <h2 class="h-sec" data-hr="Što gradimo">What we build</h2>
+      </div>
+      <div class="rail hrail">
+        <div class="hcard"><div class="hc-art a1"><span class="display">www</span></div><b data-hr="Web stranice">Websites</b><span class="muted" data-hr="Brze, precizne, na hrvatskom i engleskom">Fast, precise, in any language</span></div>
+        <div class="hcard"><div class="hc-art a2"><span class="display">{ }</span></div><b data-hr="Aplikacije i alati">Apps &amp; tools</b><span class="muted" data-hr="Interni alati koji štede sate">Internal tools that save hours</span></div>
+        <div class="hcard"><div class="hc-art a3"><span class="display">→→</span></div><b data-hr="Agenti i automatizacije">Agents &amp; automations</b><span class="muted" data-hr="Povezuju aplikacije koje već koristiš">Connect the apps you already use</span></div>
+        <div class="hcard"><div class="hc-art a4"><img src="assets/home/t09.jpg" alt="" loading="lazy"></div><b data-hr="Brend filmovi">Brand films</b><span class="muted" data-hr="Od scenarija do finalnog reza">From script to final cut</span></div>
+        <div class="hcard"><div class="hc-art a5"><img src="assets/home/t02.jpg" alt="" loading="lazy"></div><b data-hr="Ključni vizuali">Key art</b><span class="muted" data-hr="Jedan izgled posvuda">One look, everywhere</span></div>
+      </div>
     </div>
   </section>
 
   <!-- probAI -->
-  <section class="block" id="probai">
+  <section class="sec" id="probai">
     <div class="wrap">
-      <div class="head reveal">
-        <span class="mono">03 — probAI</span>
-        <div class="course-title"><a href="https://claude.ai/artifact/JEE5M4aGViHthUP4D3KjKq" target="_blank" rel="noopener" class="probai">prob<i>AI</i></a></div>
-        <h2 data-hr="Sve što ti treba za početak. <span class=&quot;muted&quot;>Ništa viška.</span>">Everything you need to start. <span class="muted">Nothing you don't.</span></h2>
-      </div>
-      <ol class="modules reveal">
-        <li><span class="mono">01</span><div><h3 data-hr="Što je AI">What AI is</h3><p data-hr="Što je umjetna inteligencija, zašto ponekad izmišlja i koji chatbot izabrati.">What artificial intelligence is, why it sometimes makes things up, and which chatbot to pick.</p></div><span class="tag mono" data-hr="10 min">10 min</span></li>
-        <li><span class="mono">02</span><div><h3 data-hr="Kako razgovarati s AI-em">How to talk to AI</h3><p data-hr="Četiri sastojka dobrog upita i kako doraditi odgovor razgovorom.">The four ingredients of a good prompt, and how to refine the answer by talking it through.</p></div><span class="tag mono" data-hr="9 min">9 min</span></li>
-        <li><span class="mono">03</span><div><h3 data-hr="Slike iz teksta">Images from text</h3><p data-hr="Kako AI od teksta napravi sliku, kako je dobro opisati i kad je smiješ objaviti.">How AI turns text into an image, how to describe it well, and when you're allowed to post it.</p></div><span class="tag mono" data-hr="9 min">9 min</span></li>
-        <li><span class="mono">04</span><div><h3 data-hr="Sigurnost i tvoji podaci">Safety and your data</h3><p data-hr="Što se ne upisuje u chatbot, kako prepoznati prijevaru uz AI i kako zaštititi svoj račun.">What never goes into a chatbot, how to spot AI scams, and how to protect your account.</p></div><span class="tag mono" data-hr="8 min">8 min</span></li>
-        <li><span class="mono">05</span><div><h3 data-hr="AI u stvarnom danu">AI in a real day</h3><p data-hr="Dokumenti, fotografije, glas i provjera izvora: kako AI štedi vrijeme, a da ne nasjedneš.">Documents, photos, voice and checking sources: how AI saves you time without fooling you.</p></div><span class="tag mono" data-hr="8 min">8 min</span></li>
-        <li><span class="mono">06</span><div><h3 data-hr="Završni projekt i potvrda">Final project and certificate</h3><p data-hr="Jedan stvaran zadatak iz tvog života, od prvog upita do provjere, i potvrda o završetku.">One real task from your own life, from the first prompt to the check, plus a certificate of completion.</p></div><span class="tag mono" data-hr="Projekt">Project</span></li>
-      </ol>
-      <div class="course-foot reveal">
-        <div class="facts3">
-          <div><b data-hr="Bez predznanja">No experience needed</b><span class="muted" data-hr="Radi s chatbotom koji već imaš.">Works with the chatbot you already use.</span></div>
-          <div><b data-hr="Oko sat vremena">About an hour</b><span class="muted" data-hr="6 lekcija, svojim tempom.">6 lessons, at your own pace.</span></div>
-          <div><b data-hr="Na hrvatskom">In Croatian</b><span class="muted" data-hr="Uz potvrdu o završetku.">With a certificate at the end.</span></div>
-          <div><b class="price">20 €</b><span class="muted" data-hr="Za svih šest lekcija.">For all six lessons.</span></div>
+      <div class="pa">
+        <div class="pa-head">
+          <a class="probai big" href="https://claude.ai/artifact/JEE5M4aGViHthUP4D3KjKq" target="_blank" rel="noopener">prob<i>AI</i></a>
+          <p data-hr="Nauči osnove AI-a u šest interaktivnih lekcija. Na hrvatskom, oko sat vremena, 20 €.">Learn the basics of AI in six interactive lessons. In Croatian, about an hour, 20 €.</p>
         </div>
-        <a class="btn-probai" href="https://claude.ai/artifact/JEE5M4aGViHthUP4D3KjKq" target="_blank" rel="noopener"><span class="lbl" data-hr="Probaj">Try</span><span class="probai">prob<i>AI</i></span><span class="arrow">↗</span></a>
+        <ol class="lessons">
+          <li><span class="ln">01</span><div><b data-hr="Što je AI">What AI is</b><span class="muted" data-hr="Zašto ponekad izmišlja i koji chatbot izabrati">Why it makes things up, and which chatbot to pick</span></div><span class="mono">10 min</span></li>
+          <li><span class="ln">02</span><div><b data-hr="Kako razgovarati s AI-em">How to talk to AI</b><span class="muted" data-hr="Četiri sastojka dobrog upita">The four ingredients of a good prompt</span></div><span class="mono">9 min</span></li>
+          <li><span class="ln">03</span><div><b data-hr="Slike iz teksta">Images from text</b><span class="muted" data-hr="Kako je dobro opisati i kad je smiješ objaviti">How to describe it, and when you can post it</span></div><span class="mono">9 min</span></li>
+          <li><span class="ln">04</span><div><b data-hr="Sigurnost i tvoji podaci">Safety and your data</b><span class="muted" data-hr="Što se nikad ne upisuje u chatbot">What never goes into a chatbot</span></div><span class="mono">8 min</span></li>
+          <li><span class="ln">05</span><div><b data-hr="AI u stvarnom danu">AI in a real day</b><span class="muted" data-hr="Dokumenti, fotografije, glas i provjera izvora">Documents, photos, voice and checking sources</span></div><span class="mono">8 min</span></li>
+          <li><span class="ln">06</span><div><b data-hr="Završni projekt i potvrda">Final project and certificate</b><span class="muted" data-hr="Jedan stvaran zadatak iz tvog života">One real task from your own life</span></div><span class="mono" data-hr="Projekt">Project</span></li>
+        </ol>
+        <a class="btn pop" href="https://claude.ai/artifact/JEE5M4aGViHthUP4D3KjKq" target="_blank" rel="noopener"><span data-hr="Probaj">Try</span> <span class="probai">prob<i>AI</i></span> <span class="arrow">↗</span></a>
       </div>
     </div>
   </section>
 
   <!-- Final CTA -->
-  <section class="contact on-dark" id="contact">
-    <div class="wrap reveal">
-      <svg class="symbol" viewBox="22 36 142 152" aria-hidden="true"><circle cx="86" cy="112" r="50" fill="none" stroke="currentColor" stroke-width="28"/><path d="M150,50 V174" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round"/></svg>
-      <h2 data-hr="Budućnost se neće sama izgraditi.">The future won't build itself.</h2>
-      <p data-hr="Prepusti nama ili nauči osnove uz probAI. Kako god, kreni danas.">Hand it to us, or learn the basics with probAI. Either way, start today.</p>
+  <section class="final">
+    <div class="wrap">
+      <h2 class="display" data-hr="Budućnost se<br><span class=&quot;acc-t&quot;>neće sama izgraditi.</span>">The future won't<br><span class="acc-t">build itself.</span></h2>
       <div class="cta">
-        <a class="btn" href="mailto:rndr.contact@gmail.com?subject=New%20project%20for%20arhik"><span data-hr="Pokreni projekt">Start a project</span> <span class="arrow">↗</span></a>
-        <a class="btn-probai" href="https://claude.ai/artifact/JEE5M4aGViHthUP4D3KjKq" target="_blank" rel="noopener"><span class="probai">prob<i>AI</i></span><span class="arrow">↗</span></a>
+        <a class="btn acc" href="mailto:rndr.contact@gmail.com?subject=New%20project%20for%20arhik"><span data-hr="Pokreni projekt">Start a project</span> <span class="arrow">↗</span></a>
+        <a class="btn ghost" href="mailto:rndr.contact@gmail.com">rndr.contact@gmail.com</a>
       </div>
-      <a class="mail" href="mailto:rndr.contact@gmail.com">rndr.contact@gmail.com</a>
     </div>
   </section>
 </main>
 
-<footer class="big-foot">
+<footer class="foot">
   <div class="wrap">
     <div class="foot-row">
       <nav><a href="#services" data-hr="Usluge">Services</a><a href="#work" data-hr="Radovi">Work</a><a href="#probai">probAI</a><a href="mailto:rndr.contact@gmail.com">Email</a></nav>
-      <span data-hr="© 2026 arhik · Ovaj web je napravljen s AI-em">© 2026 arhik · This site was built with AI</span>
+      <span class="muted" data-hr="© 2026 arhik · Ovaj web je napravljen s AI-em">© 2026 arhik · This site was built with AI</span>
     </div>
     <svg class="giant" viewBox="22 36 542 152" aria-hidden="true"><circle cx="86" cy="112" r="50" fill="none" stroke="currentColor" stroke-width="28"/><path d="M150,50 V174" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round"/><g transform="translate(260.6,56)"><g fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0.00,0)"><circle cx="35.0" cy="65.0" r="30.5"/><path d="M65.5,34.5 V95.5"/></g><g transform="translate(88.00,0)"><path d="M4.5,34.5 V95.5"/><path d="M4.5,61.5 A27,27 0 0 1 31.5,34.5"/></g><g transform="translate(144.00,0)"><path d="M4.5,4.5 V95.5"/><path d="M4.5,59.5 A25,25 0 0 1 54.5,59.5 V95.5"/></g><g transform="translate(221.00,0)"><path d="M4.5,34.5 V95.5"/><circle cx="4.5" cy="14" r="8" fill="currentColor" stroke="none"/></g><g transform="translate(248.00,0)"><path d="M4.5,4.5 V95.5"/><path d="M5.5,74 L44,34.5"/><path d="M22,57 L46,95.5"/></g></g></g></svg>
   </div>
 </footer>
 
-<script src="assets/site.js" defer></script>
+<script src="assets/home.js" defer></script>
 </body>
 </html>
